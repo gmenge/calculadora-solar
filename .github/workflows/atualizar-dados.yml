@@ -36,13 +36,20 @@ jobs:
         run: python scripts/coletar_precos.py
         continue-on-error: true
 
-      - name: Mapa de municípios (mensal)
+            - name: Mapa de municípios (mensal)
         if: github.event.schedule == '41 9 3 * *' || inputs.municipios
         run: |
           pip install --quiet pyarrow
-          curl -sSfL -o "$RUNNER_TEMP/gd.parquet" \
-            "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/cd29f6eb-e08d-4db7-b6fb-ed6e3b682d27/download/empreendimento-geracao-distribuida.parquet"
-          echo "GD_ARG=--gd $RUNNER_TEMP/gd.parquet" >> "$GITHUB_ENV"
+          # O portal da ANEEL às vezes fica fora do ar; tenta algumas vezes e,
+          # se não der, segue sem o mapa (mantém o anterior) em vez de derrubar o job.
+          if curl -sSfL --connect-timeout 30 --max-time 900 \
+               --retry 4 --retry-delay 60 --retry-all-errors \
+               -o "$RUNNER_TEMP/gd.parquet" \
+               "https://dadosabertos.aneel.gov.br/dataset/5e0fafd2-21b9-4d5b-b622-40438d40aba2/resource/cd29f6eb-e08d-4db7-b6fb-ed6e3b682d27/download/empreendimento-geracao-distribuida.parquet"; then
+            echo "GD_ARG=--gd $RUNNER_TEMP/gd.parquet" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Não foi possível baixar o parquet da ANEEL; mapa de municípios não atualizado nesta execução."
+          fi
 
       - name: Tarifas ANEEL
         run: python scripts/atualizar_dados.py $GD_ARG
