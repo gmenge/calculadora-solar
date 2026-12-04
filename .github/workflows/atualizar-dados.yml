@@ -36,7 +36,7 @@ jobs:
         run: python scripts/coletar_precos.py
         continue-on-error: true
 
-            - name: Mapa de municípios (mensal)
+      - name: Mapa de municípios (mensal)
         if: github.event.schedule == '41 9 3 * *' || inputs.municipios
         run: |
           pip install --quiet pyarrow
