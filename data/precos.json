@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T22:55Z",
+ "gerado": "2026-12-08T21:25Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
@@ -142,7 +142,7 @@
   {
    "marca": "Gokin",
    "valor": 1.2662,
-   "ofertas": 10,
+   "ofertas": 9,
    "lojas": [
     "Neosolar"
    ]
