@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-08T21:25Z",
+ "gerado": "2026-12-10T00:10Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
    "nome": "Neosolar",
    "site": "https://www.neosolar.com.br",
    "ok": true,
-   "ofertas": 18
+   "ofertas": 16
   },
   {
    "nome": "Energia Total",
@@ -21,14 +21,14 @@
   }
  ],
  "modulo": {
-  "valor": 1.7932,
+  "valor": 1.7949,
   "porLoja": {
-   "Neosolar": 1.3657,
+   "Neosolar": 1.3692,
    "Energia Total": 2.2206
   },
   "min": 1.1364,
   "max": 2.2206,
-  "ofertas": 15
+  "ofertas": 14
  },
  "inversorCurva": {
   "a": 678.03,
@@ -136,7 +136,7 @@
   },
   "min": 666.22,
   "max": 710.67,
-  "ofertas": 3
+  "ofertas": 2
  },
  "marcasModulo": [
   {
