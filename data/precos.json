@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-11T02:41Z",
+ "gerado": "2026-12-12T02:32Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
    "nome": "Neosolar",
    "site": "https://www.neosolar.com.br",
    "ok": true,
-   "ofertas": 20
+   "ofertas": 23
   },
   {
    "nome": "Energia Total",
@@ -21,14 +21,14 @@
   }
  ],
  "modulo": {
-  "valor": 1.7434,
+  "valor": 1.7128,
   "porLoja": {
-   "Neosolar": 1.2662,
+   "Neosolar": 1.2049,
    "Energia Total": 2.2206
   },
   "min": 1.1364,
   "max": 2.2206,
-  "ofertas": 18
+  "ofertas": 21
  },
  "inversorCurva": {
   "a": 678.03,
@@ -141,16 +141,16 @@
  "marcasModulo": [
   {
    "marca": "Gokin",
-   "valor": 1.2662,
-   "ofertas": 9,
+   "valor": 1.269,
+   "ofertas": 8,
    "lojas": [
     "Neosolar"
    ]
   },
   {
    "marca": "Ronma",
-   "valor": 1.1932,
-   "ofertas": 4,
+   "valor": 1.1805,
+   "ofertas": 6,
    "lojas": [
     "Neosolar"
    ]
