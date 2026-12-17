@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-16T19:30Z",
+ "gerado": "2026-12-17T15:51Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
    "nome": "Neosolar",
    "site": "https://www.neosolar.com.br",
    "ok": true,
-   "ofertas": 25
+   "ofertas": 26
   },
   {
    "nome": "Energia Total",
@@ -21,17 +21,17 @@
   }
  ],
  "modulo": {
-  "valor": 1.717,
+  "valor": 1.7144,
   "porLoja": {
-   "Neosolar": 1.2133,
+   "Neosolar": 1.2081,
    "Energia Total": 2.2206
   },
   "min": 1.1364,
   "max": 2.2206,
-  "ofertas": 23
+  "ofertas": 24
  },
  "inversorCurva": {
-  "a": 678.03,
+  "a": 677.88,
   "b": 0.9257,
   "ofertas": 23,
   "porLoja": {
@@ -70,12 +70,12 @@
    "deKw": 5.5,
    "ateKw": 8.5,
    "kwMedio": 6.0,
-   "valor": 499.925,
+   "valor": 499.8325,
    "porLoja": {
-    "Neosolar": 400.02,
+    "Neosolar": 399.835,
     "Energia Total": 599.83
    },
-   "min": 391.87,
+   "min": 391.25,
    "max": 599.83,
    "ofertas": 3
   },
@@ -129,28 +129,36 @@
   }
  ],
  "microinversor": {
-  "valor": 688.445,
+  "valor": 688.905,
   "porLoja": {
-   "Neosolar": 710.67,
+   "Neosolar": 711.59,
    "Energia Total": 666.22
   },
   "min": 666.22,
-  "max": 710.67,
+  "max": 711.59,
   "ofertas": 2
  },
  "marcasModulo": [
   {
-   "marca": "DAH",
-   "valor": 1.2889,
+   "marca": "Gokin",
+   "valor": 1.2699,
+   "ofertas": 8,
+   "lojas": [
+    "Neosolar"
+   ]
+  },
+  {
+   "marca": "Maxeon",
+   "valor": 1.427,
    "ofertas": 2,
    "lojas": [
     "Neosolar"
    ]
   },
   {
-   "marca": "Gokin",
-   "valor": 1.269,
-   "ofertas": 8,
+   "marca": "Osda",
+   "valor": 1.2,
+   "ofertas": 2,
    "lojas": [
     "Neosolar"
    ]
@@ -175,57 +183,57 @@
  "marcasInversor": [
   {
    "marca": "Canadian",
-   "valor": 1.112,
+   "valor": 1.1122,
    "ofertas": 8,
    "lojas": [
     "Energia Total"
    ],
-   "fator": 1.112
+   "fator": 1.1122
   },
   {
    "marca": "Deye",
-   "valor": 1.3741,
+   "valor": 1.3744,
    "ofertas": 3,
    "lojas": [
     "Energia Total"
    ],
-   "fator": 1.3741
+   "fator": 1.3744
   },
   {
    "marca": "Growatt",
-   "valor": 1.3102,
+   "valor": 1.3105,
    "ofertas": 2,
    "lojas": [
     "Energia Total"
    ],
-   "fator": 1.3102
+   "fator": 1.3105
   },
   {
    "marca": "Livoltek",
-   "valor": 0.6795,
+   "valor": 0.6793,
    "ofertas": 2,
    "lojas": [
     "Neosolar"
    ],
-   "fator": 0.6795
+   "fator": 0.6793
   },
   {
    "marca": "Solis",
-   "valor": 0.9624,
+   "valor": 0.9626,
    "ofertas": 4,
    "lojas": [
     "Energia Total"
    ],
-   "fator": 0.9624
+   "fator": 0.9626
   },
   {
    "marca": "WDC",
-   "valor": 0.7692,
+   "valor": 0.7694,
    "ofertas": 2,
    "lojas": [
     "Energia Total"
    ],
-   "fator": 0.7692
+   "fator": 0.7694
   }
  ]
 }
