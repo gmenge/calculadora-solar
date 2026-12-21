@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T15:17Z",
+ "gerado": "2026-12-21T19:00Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
@@ -21,9 +21,9 @@
   }
  ],
  "modulo": {
-  "valor": 1.7171,
+  "valor": 1.7285,
   "porLoja": {
-   "Neosolar": 1.2136,
+   "Neosolar": 1.2363,
    "Energia Total": 2.2206
   },
   "min": 1.1364,
@@ -141,16 +141,8 @@
  "marcasModulo": [
   {
    "marca": "Gokin",
-   "valor": 1.2684,
-   "ofertas": 10,
-   "lojas": [
-    "Neosolar"
-   ]
-  },
-  {
-   "marca": "Osda",
-   "valor": 1.2,
-   "ofertas": 2,
+   "valor": 1.2535,
+   "ofertas": 12,
    "lojas": [
     "Neosolar"
    ]
