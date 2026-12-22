@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T19:00Z",
+ "gerado": "2026-12-22T16:49Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
@@ -11,8 +11,7 @@
   {
    "nome": "Energia Total",
    "site": "https://www.energiatotal.com.br",
-   "ok": true,
-   "ofertas": 24
+   "ok": false
   },
   {
    "nome": "Solar Brasil",
@@ -21,122 +20,37 @@
   }
  ],
  "modulo": {
-  "valor": 1.7285,
+  "valor": 1.2363,
   "porLoja": {
-   "Neosolar": 1.2363,
-   "Energia Total": 2.2206
+   "Neosolar": 1.2363
   },
   "min": 1.1364,
-  "max": 2.2206,
-  "ofertas": 25
+  "max": 1.5508,
+  "ofertas": 24
  },
- "inversorCurva": {
-  "a": 677.88,
-  "b": 0.9257,
-  "ofertas": 23,
-  "porLoja": {
-   "Neosolar": 2,
-   "Energia Total": 21
-  },
-  "deKw": 2.0,
-  "ateKw": 75.0
- },
+ "inversorCurva": null,
  "inversores": [
-  {
-   "deKw": 0,
-   "ateKw": 3.5,
-   "kwMedio": 2.5,
-   "valor": 1632.085,
-   "porLoja": {
-    "Energia Total": 1632.085
-   },
-   "min": 1150.0,
-   "max": 2114.17,
-   "ofertas": 2
-  },
-  {
-   "deKw": 3.5,
-   "ateKw": 5.5,
-   "kwMedio": 5.0,
-   "valor": 806.235,
-   "porLoja": {
-    "Energia Total": 806.235
-   },
-   "min": 510.0,
-   "max": 920.0,
-   "ofertas": 4
-  },
   {
    "deKw": 5.5,
    "ateKw": 8.5,
-   "kwMedio": 6.0,
-   "valor": 499.8325,
+   "kwMedio": 6.75,
+   "valor": 399.835,
    "porLoja": {
-    "Neosolar": 399.835,
-    "Energia Total": 599.83
+    "Neosolar": 399.835
    },
    "min": 391.25,
-   "max": 599.83,
-   "ofertas": 3
-  },
-  {
-   "deKw": 8.5,
-   "ateKw": 12.5,
-   "kwMedio": 9.0,
-   "valor": 716.76,
-   "porLoja": {
-    "Energia Total": 716.76
-   },
-   "min": 637.78,
-   "max": 824.44,
-   "ofertas": 3
-  },
-  {
-   "deKw": 12.5,
-   "ateKw": 20.5,
-   "kwMedio": 16.5,
-   "valor": 565.205,
-   "porLoja": {
-    "Energia Total": 565.205
-   },
-   "min": 358.28,
-   "max": 759.36,
-   "ofertas": 4
-  },
-  {
-   "deKw": 20.5,
-   "ateKw": 40.5,
-   "kwMedio": 30.0,
-   "valor": 573.2,
-   "porLoja": {
-    "Energia Total": 573.2
-   },
-   "min": 466.67,
-   "max": 733.48,
-   "ofertas": 5
-  },
-  {
-   "deKw": 40.5,
-   "ateKw": 80,
-   "kwMedio": 60.0,
-   "valor": 483.33,
-   "porLoja": {
-    "Energia Total": 483.33
-   },
-   "min": 471.54,
-   "max": 533.33,
-   "ofertas": 3
+   "max": 408.42,
+   "ofertas": 2
   }
  ],
  "microinversor": {
-  "valor": 688.905,
+  "valor": 711.59,
   "porLoja": {
-   "Neosolar": 711.59,
-   "Energia Total": 666.22
+   "Neosolar": 711.59
   },
-  "min": 666.22,
+  "min": 711.59,
   "max": 711.59,
-  "ofertas": 2
+  "ofertas": 1
  },
  "marcasModulo": [
   {
@@ -164,60 +78,5 @@
    ]
   }
  ],
- "marcasInversor": [
-  {
-   "marca": "Canadian",
-   "valor": 1.1122,
-   "ofertas": 8,
-   "lojas": [
-    "Energia Total"
-   ],
-   "fator": 1.1122
-  },
-  {
-   "marca": "Deye",
-   "valor": 1.3744,
-   "ofertas": 3,
-   "lojas": [
-    "Energia Total"
-   ],
-   "fator": 1.3744
-  },
-  {
-   "marca": "Growatt",
-   "valor": 1.3105,
-   "ofertas": 2,
-   "lojas": [
-    "Energia Total"
-   ],
-   "fator": 1.3105
-  },
-  {
-   "marca": "Livoltek",
-   "valor": 0.6793,
-   "ofertas": 2,
-   "lojas": [
-    "Neosolar"
-   ],
-   "fator": 0.6793
-  },
-  {
-   "marca": "Solis",
-   "valor": 0.9626,
-   "ofertas": 4,
-   "lojas": [
-    "Energia Total"
-   ],
-   "fator": 0.9626
-  },
-  {
-   "marca": "WDC",
-   "valor": 0.7694,
-   "ofertas": 2,
-   "lojas": [
-    "Energia Total"
-   ],
-   "fator": 0.7694
-  }
- ]
+ "marcasInversor": []
 }
