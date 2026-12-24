@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-23T16:42Z",
+ "gerado": "2026-12-24T16:34Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
    "nome": "Neosolar",
    "site": "https://www.neosolar.com.br",
    "ok": true,
-   "ofertas": 26
+   "ofertas": 3
   },
   {
    "nome": "Energia Total",
@@ -21,14 +21,13 @@
   }
  ],
  "modulo": {
-  "valor": 1.7307,
+  "valor": 2.2206,
   "porLoja": {
-   "Neosolar": 1.2408,
    "Energia Total": 2.2206
   },
-  "min": 1.1364,
+  "min": 2.2206,
   "max": 2.2206,
-  "ofertas": 24
+  "ofertas": 1
  },
  "inversorCurva": {
   "a": 677.88,
@@ -138,32 +137,7 @@
   "max": 711.59,
   "ofertas": 2
  },
- "marcasModulo": [
-  {
-   "marca": "Gokin",
-   "valor": 1.2535,
-   "ofertas": 12,
-   "lojas": [
-    "Neosolar"
-   ]
-  },
-  {
-   "marca": "Ronma",
-   "valor": 1.1805,
-   "ofertas": 6,
-   "lojas": [
-    "Neosolar"
-   ]
-  },
-  {
-   "marca": "Ztroon",
-   "valor": 1.5366,
-   "ofertas": 4,
-   "lojas": [
-    "Neosolar"
-   ]
-  }
- ],
+ "marcasModulo": [],
  "marcasInversor": [
   {
    "marca": "Canadian",
