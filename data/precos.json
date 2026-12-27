@@ -1,12 +1,12 @@
 {
- "gerado": "2026-12-26T15:44Z",
+ "gerado": "2026-12-27T16:14Z",
  "metodo": "Mediana das ofertas em estoque de cada loja, sem valores extremos; valor final = média entre as lojas.",
  "fontes": [
   {
    "nome": "Neosolar",
    "site": "https://www.neosolar.com.br",
    "ok": true,
-   "ofertas": 26
+   "ofertas": 24
   },
   {
    "nome": "Energia Total",
@@ -21,14 +21,14 @@
   }
  ],
  "modulo": {
-  "valor": 1.7307,
+  "valor": 1.7434,
   "porLoja": {
-   "Neosolar": 1.2408,
+   "Neosolar": 1.2662,
    "Energia Total": 2.2206
   },
   "min": 1.1364,
   "max": 2.2206,
-  "ofertas": 24
+  "ofertas": 22
  },
  "inversorCurva": {
   "a": 677.88,
@@ -149,8 +149,8 @@
   },
   {
    "marca": "Ronma",
-   "valor": 1.1805,
-   "ofertas": 6,
+   "valor": 1.1932,
+   "ofertas": 4,
    "lojas": [
     "Neosolar"
    ]
